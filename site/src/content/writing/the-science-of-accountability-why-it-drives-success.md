@@ -73,7 +73,7 @@ Consider this morning routine:
 
 **7:00 AM:** Your phone buzzes.
 
-*“Morning Mark! Ready to crush it today? How did yesterday’s workout feel?”*
+*“Morning! Ready to crush it today? How did yesterday’s workout feel?”*
 
 You reply: *“Solid. Hit 15-second planche holds.”*
 
